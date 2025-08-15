@@ -1,0 +1,76 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #1a1a2e;
+    color: #e0e0e0;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: #2c2c54;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    max-width: 90%;
+    overflow-x: auto;
+}
+
+h1 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 1em;
+    min-width: 600px;
+}
+
+table thead tr {
+    background-color: #37378f;
+    color: #ffffff;
+    text-align: left;
+}
+
+table th, table td {
+    padding: 12px 15px;
+}
+
+table tbody tr {
+    border-bottom: 1px solid #eee9e9;
+}
+
+table tbody tr:nth-of-type(even) {
+    background-color: #44444b;
+}
+
+table tbody tr:nth-of-type(odd) {
+    background-color: #44444b;
+}
+
+table tbody tr:hover {
+    background-color:  #44444b;
+    color: #fff;
+    cursor: pointer;
+}
+
+table tbody tr:last-of-type {
+    border-bottom: 2px solid #44444b;
+}
+
+td {
+    transition: background-color 0.3s ease;
+}
+
+td:first-child {
+    font-weight: bold;
+    color: #44444b;
+}
